@@ -1,0 +1,58 @@
+{
+ "tr": {
+  "name": "Lockie: Pet Widget",
+  "subtitle": "Kilit ekranında evcil hayvan",
+  "promo": "Dostun kilit ekranında yaşar, seni özleyince küser! Besle, sev, giydir, büyüt. Yeni: bağlantı gönder, aynı hayvana arkadaşınla birlikte bakın.",
+  "keywords": "kedi,köpek,tavşan,aksolotl,kapibara,hamster,papağan,kirpi,sanal,bakım,ortak,arkadaş,giydirme,tatlı",
+  "description": "Lockie, kilit ekranında ve ana ekranında yaşayan minik bir dost. Telefonuna her baktığında orada: acıkmış, keyifli, uykulu ya da sana küsmüş.\n\nKİLİT EKRANINDA YAŞAR\n• Widget'ı ekle, dostunu uygulamayı açmadan gör\n• Renkli kartı aç: dostun kilit ekranında oyundaki renkleriyle dursun (kart, oyunu her açtığında 8 saatliğine yenilenir)\n• Besle ve Sev düğmeleri ana ekran widget'ında da çalışır\n• Ruh hali değiştikçe widget'taki hali de değişir\n\nARKADAŞINLA ORTAK DOST\n• Bir davet bağlantısı gönder, aynı hayvana birlikte bakın\n• Arkadaşın besledi mi, sevdi mi, ne giydirdi: hepsini gör\n• Üyelik yok, yalnızca davet ettiğin kişiler katılır\n\n8 DOST, 8 AYRI KİŞİLİK\nKedi, köpek, papağan, tavşan, hamster, kirpi, kapibara ve aksolotl. Her birinin kendine özgü bakımı ve tepkisi var: kedi sırtüstü yuvarlanır, köpek kuyruk sallar, kapibara ılık küvette keyif yapar, aksolotl akvaryumunda takla atar.\n\nBAKIM HEP ÜCRETSİZ\n• Besle, sev, tara, yıka, gezdir: hiçbiri paralı ya da reklamlı değil\n• Dostun asla ölmez. Uzun süre uğramazsan biraz küser, o kadar\n• Bebekten yetişkine, 25 günde gözünün önünde büyür: ilk adımlar, gençlik, ilk hüner\n\nGİYDİR VE DÖŞE\n• Şapkalar, gözlükler, tasmalar, kıyafetler ve komple kostümler\n• Oda eşyaları ve 6 oda rengi\n• Satın almadan önce dostunun üzerinde dene\n\nKISA VE TATLI OYUNLAR\n• Yemek Yakala, Hop Hop, Eşini Bul, Şarkı Tekrarı\n• Macera: her bölümü hediyeli, günden güne açılan hedefler\n• Günlük görevler, giriş ödülü ve günün bulmacası\n\nHesap açmak gerekmez. Türkçe ve İngilizce.\n\nLockie ücretsizdir. İsteğe bağlı ödüllü reklamlar ve altın paketleri (uygulama içi satın alma) içerir. Altın yalnızca süsler ve yeni dostlar içindir; oynayarak da kazanılır."
+ },
+ "en": {
+  "name": "Lockie: Pet Widget",
+  "subtitle": "A tiny pet on your Lock Screen",
+  "promo": "A friend that lives on your Lock Screen and sulks when it misses you! Feed, cuddle, dress, raise it. New: send a link and care for one pet with a friend.",
+  "keywords": "cat,dog,bunny,axolotl,capybara,hamster,parrot,hedgehog,virtual,care,cute,cozy,dress,home,kitty",
+  "description": "Lockie is a tiny friend that lives on your Lock Screen and Home Screen. Every time you look at your phone it is there: hungry, happy, sleepy or sulking at you.\n\nLIVES ON YOUR LOCK SCREEN\n• Add the widget and see your pet without opening the app\n• Turn on the color card to keep your pet on your Lock Screen in full color (the card renews for 8 hours each time you open the game)\n• Feed and Pet buttons work right on the Home Screen widget\n• Its look changes with its mood\n\nSHARE A PET WITH A FRIEND\n• Send an invite link and look after the same pet together\n• See when your friend fed it, cuddled it or dressed it up\n• No sign-up, and only people you invite can join\n\n8 FRIENDS, 8 PERSONALITIES\nCat, dog, parrot, rabbit, hamster, hedgehog, capybara and axolotl. Each has its own care and its own reactions: the cat rolls on its back, the dog wags its tail, the capybara relaxes in a warm tub and the axolotl flips in its tank.\n\nCARE IS ALWAYS FREE\n• Feeding, petting, brushing, bathing and walks never cost money or need an ad\n• Your pet never dies. Stay away too long and it sulks a little, that's all\n• Watch it grow from baby to adult over 25 days: first steps, teenage days, first trick\n\nDRESS UP AND DECORATE\n• Hats, glasses, collars, outfits and full costumes\n• Room items and 6 room colours\n• Try everything on your pet before you buy\n\nSHORT AND SWEET GAMES\n• Snack Catch, Hop Hop, Match Pairs, Copy the Song\n• Adventure: new goals open day by day, with a gift for every chapter\n• Daily quests, login rewards and a daily puzzle\n\nNo account needed. English and Turkish.\n\nLockie is free. It contains optional rewarded ads and gold packs (in-app purchases). Gold is only for decorations and new friends, and you can earn it by playing."
+ },
+ "iap": {
+  "com.lockie.oyun.gold.small": {
+   "tr": [
+    "500 Altın",
+    "Süsler ve yeni dostlar için 500 altın"
+   ],
+   "en": [
+    "500 Gold",
+    "500 gold for items and new friends"
+   ]
+  },
+  "com.lockie.oyun.gold.medium": {
+   "tr": [
+    "1.500 Altın",
+    "Süsler ve yeni dostlar için 1.500 altın"
+   ],
+   "en": [
+    "1,500 Gold",
+    "1,500 gold for items and new friends"
+   ]
+  },
+  "com.lockie.oyun.gold.large": {
+   "tr": [
+    "3.500 Altın",
+    "Süsler ve yeni dostlar için 3.500 altın"
+   ],
+   "en": [
+    "3,500 Gold",
+    "3,500 gold for items and new friends"
+   ]
+  },
+  "com.lockie.oyun.gold.starter": {
+   "tr": [
+    "Başlangıç Paketi",
+    "1.500 altın ve başlangıç atkısı"
+   ],
+   "en": [
+    "Starter Pack",
+    "1,500 gold and the starter scarf"
+   ]
+  }
+ }
+}

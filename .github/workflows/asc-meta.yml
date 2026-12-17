@@ -1,0 +1,24 @@
+# Mağaza metinleri ve ekran görüntüleri: App Store Connect API ile (tarayıcı girişi gerekmez).
+# Tetikleme: Tools/asc-gonder.sh bu dosyayı, Tools/asc_meta.py'yi, texts.json'u ve store_tr/store_en'i lockie-ios deposunun "asc-meta" dalına iter.
+# Gizliler (değerleri asla dosyaya yazılmaz): ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8. Yalnız "hazırlanıyor" sürümüne yazar, incelemeye göndermez.
+name: App Store metinleri
+on:
+  push:
+    branches: [asc-meta]
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yükle
+        env:
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+          BUNDLE_ID: com.lockie.oyun
+        run: |
+          pip install --quiet pyjwt cryptography requests
+          mkdir -p "$HOME/k" && printf '%s\n' "$KEY_P8" > "$HOME/k/key.p8"
+          KEY_PATH="$HOME/k/key.p8" python asc_meta.py
+          rm -f "$HOME/k/key.p8"
