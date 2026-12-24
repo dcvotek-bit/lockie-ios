@@ -13,6 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         paket: [eski, yeni]
+        gpu: [swiftshader_indirect, swangle_indirect]
     steps:
       - uses: actions/checkout@v4
       - name: Paket
@@ -21,10 +22,11 @@ jobs:
           if ls aab/${{ matrix.paket }}.part* >/dev/null 2>&1; then cat aab/${{ matrix.paket }}.part* > a.aab; echo "var=1" >> $GITHUB_OUTPUT; ls -l a.aab; fi
       - name: Emülatör ve açılış
         if: steps.p.outputs.var == '1'
+        env: {GPU: "${{ matrix.gpu }}"}
         run: bash test.sh
       - name: Sonuç
         if: always() && steps.p.outputs.var == '1'
         run: |
           mkdir -p o; cd o; git init -q -b s; git add -A
           git -c user.name=ci -c user.email=ci@localhost commit -qm sonuc --allow-empty
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc3-${{ matrix.paket }}
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc4-${{ matrix.paket }}-${{ matrix.gpu }}
