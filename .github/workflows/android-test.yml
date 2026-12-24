@@ -1,8 +1,8 @@
 name: Android açılış testi
 on:
   push:
-    branches: [android-test]
-concurrency: {group: android-test, cancel-in-progress: true}
+    branches: [android-test-x64]
+concurrency: {group: android-test-x64, cancel-in-progress: true}
 permissions:
   contents: write
 jobs:
@@ -12,15 +12,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        paket: [yeni]
+        paket: [x64]
         gpu: [swangle_indirect]
-        api: [35, 36]
+        api: [34]
     steps:
       - uses: actions/checkout@v4
       - name: Paket
         id: p
         run: |
-          if ls aab/${{ matrix.paket }}.part* >/dev/null 2>&1; then cat aab/${{ matrix.paket }}.part* > a.aab; echo "var=1" >> $GITHUB_OUTPUT; ls -l a.aab; fi
+          if ls aab/${{ matrix.paket }}.part* >/dev/null 2>&1; then cat aab/${{ matrix.paket }}.part* > a.apk; echo "var=1" >> $GITHUB_OUTPUT; ls -l a.apk; fi
       - name: Emülatör ve açılış
         if: steps.p.outputs.var == '1'
         env: {GPU: "${{ matrix.gpu }}", API: "${{ matrix.api }}"}
