@@ -2,12 +2,13 @@ name: Android açılış testi
 on:
   push:
     branches: [android-test]
+concurrency: {group: android-test, cancel-in-progress: true}
 permissions:
   contents: write
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
@@ -26,4 +27,4 @@ jobs:
         run: |
           mkdir -p o; cd o; git init -q -b s; git add -A
           git -c user.name=ci -c user.email=ci@localhost commit -qm sonuc --allow-empty
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc-${{ matrix.paket }}
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc2-${{ matrix.paket }}

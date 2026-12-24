@@ -1,6 +1,6 @@
 set -x; mkdir -p o; exec > >(tee o/ci.txt) 2>&1
 S=$ANDROID_HOME; export PATH=$PATH:$S/emulator:$S/platform-tools:$(ls -d $S/cmdline-tools/*/bin | tail -1)
-sudo chmod 666 /dev/kvm; ls -l /dev/kvm
+export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p $ANDROID_AVD_HOME; df -h /; sudo chmod 666 /dev/kvm; ls -l /dev/kvm
 curl -sLo bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar &
 yes | sdkmanager "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" >/dev/null
 echo no | avdmanager create avd -n t -k "system-images;android-34;google_apis;x86_64" -d pixel_6 --force
@@ -9,7 +9,8 @@ keytool -genkeypair -keystore d.jks -alias d -storepass android -keypass android
 java -jar bt.jar build-apks --bundle=a.aab --output=a.apks --mode=universal --ks=d.jks --ks-key-alias=d --ks-pass=pass:android --key-pass=pass:android
 unzip -oq a.apks universal.apk
 emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4 >emu.txt 2>&1 &
-adb wait-for-device; for i in $(seq 90); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 2; done
+sleep 20; cat emu.txt; pgrep -f qemu-system || { emulator -list-avds; ls -R ~/.android ~/.config/.android | head -40; exit 1; }
+timeout 240 adb wait-for-device || { tail -40 emu.txt; exit 1; }; for i in $(seq 90); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 2; done
 adb shell getprop ro.product.cpu.abilist; adb shell wm size
 adb install -r -g universal.apk; adb shell dumpsys package com.lockie.oyun | grep -E "versionCode|versionName"
 adb logcat -c; adb logcat -G 8M
