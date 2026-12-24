@@ -21,10 +21,9 @@ sh(){ adb exec-out screencap -p > o/$1.png; }
 A=$(adb shell cmd package resolve-activity --brief com.lockie.oyun | tail -1 | tr -d '\r')
 gec(){ for i in $(seq 8); do adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; b=$(adb shell cat /sdcard/u.xml | tr '>' '\n' | grep -i 'text="continue"' | grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]' | tr -c '0-9\n' ' ')
  [ -n "$b" ] && { set -- $b; adb shell input tap $((($1+$3)/2)) $((($2+$4)/2)); return; }; sleep 2; done; }
-for m in oto oto2; do
- adb shell am force-stop com.lockie.oyun; adb shell pm clear com.lockie.oyun; sleep 1; echo "=== $m"
- case $m in oto*) adb shell am start -n $A;; *) adb shell am start -n $A -e unity -force-$m;; esac
- gec; sleep 15; sh ${m}_1; sleep 25; sh ${m}_2; sleep 30; sh ${m}_3; adb shell pidof com.lockie.oyun
-done
+adb shell am start -n $A; gec; adb shell screenrecord --time-limit 5 /sdcard/v.mp4 &
+for i in $(seq 10 34); do sleep 9; sh u$i; [ $i -ge 22 ] && adb shell input tap 540 $((1500+(i%4)*200)); done
+adb shell pidof com.lockie.oyun; adb shell dumpsys gfxinfo com.lockie.oyun | head -20; adb shell run-as com.lockie.oyun ls files
+adb shell top -b -n1 | head -12
 adb logcat -d > tam.txt; grep -E " (Unity|DEBUG|libEGL|vulkan|EGL_emulation) *:|FATAL|ActivityManager.*lockie" tam.txt | head -c 900000 > o/unity.txt
 tail -c 200000 tam.txt > o/tam_son.txt; cat emu.txt | grep -iE "gles|error|crash" | tail
