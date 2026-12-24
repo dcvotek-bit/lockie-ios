@@ -1,0 +1,121 @@
+12-24 05:30:27.766  3416  3416 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:30:27.812  3416  3416 I AndroidRuntime: Using default boot image
+12-24 05:30:27.812  3416  3416 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: FATAL EXCEPTION: Blocking Thread #1
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: Process: com.google.android.gm, PID: 2664
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: android.os.DeadObjectException
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at android.content.ContentProviderProxy.call(ContentProviderNative.java:762)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at android.content.ContentProviderClient.call(ContentProviderClient.java:601)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at android.content.ContentProviderClient.call(ContentProviderClient.java:589)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at qwz.k(PG:8)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at aaaa.a(PG:4)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at zxe.g(PG:9)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at zxa.invokeSuspend(PG:4)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at zxa.invoke(PG:2)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at zxc.invokeSuspend(PG:3)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at bbcd.resumeWith(PG:5)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at bbjb.run(PG:8)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at bbjo.k(PG:15)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at bbej.t(PG:10)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at bbej.w(PG:2)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at kle.apply(PG:29)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at aemz.a(PG:17)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at avfd.a(PG:3)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at avep.c(PG:2)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at aver.run(PG:9)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at yqa.run(PG:1)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at wvy.run(PG:9)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1012)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	at yqd.run(PG:6)
+12-24 05:30:28.656  2664  3056 E AndroidRuntime: 	Suppressed: bbiz: [bbku{Cancelling}@3fa03f5, ErrorLogging[avgy@326858a[ypr@6d317fb[Running, pool size = 14, active threads = 8, queued tasks = 0, completed tasks = 55]]]]
+12-24 05:30:28.860  3416  3416 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-24 05:30:28.865  3416  3416 W Monkey  : args: [-p, com.lockie.oyun, -c, android.intent.category.LAUNCHER, 1]
+12-24 05:30:28.865  3416  3416 W Monkey  :  arg: "com.lockie.oyun"
+12-24 05:30:28.865  3416  3416 W Monkey  : data="com.lockie.oyun"
+12-24 05:30:29.229  3416  3416 I AndroidRuntime: VM exiting with result code 0.
+12-24 05:30:30.231  1167  1167 D CarrierSvcBindHelper: onPackageAdded: com.lockie.oyun
+12-24 05:30:30.256  1167  1488 D ImsResolver: maybeAddedImsService, packageName: com.lockie.oyun
+12-24 05:30:31.507  3501  3501 I UserRestrictionsPolicyHandler: Build type DEBUG = true
+12-24 05:30:33.317   549   906 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='com.lockie.oyun, mAppProcessToken='null'}
+12-24 05:30:33.367   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:34.545   549   549 V GameManagerService_GamePackageConfiguration: No android.game_mode_config meta-data found for package com.lockie.oyun
+12-24 05:30:34.558   549   549 V GameManagerService: Package configuration not found for com.lockie.oyun
+12-24 05:30:35.670   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:38.208   937   937 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.lockie.oyun, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-24 05:30:39.764   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:41.010  1167  1167 D CarrierSvcBindHelper: onPackageModified: com.lockie.oyun
+12-24 05:30:41.246  1167  1488 D ImsResolver: maybeAddedImsService, packageName: com.lockie.oyun
+12-24 05:30:47.022   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:48.579   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:49.153   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:50.822   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:30:56.754  1763  1763 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.lockie.oyun], userId:[0], reason:[package is added.].
+12-24 05:31:04.117  1763  1763 I AiAiEcho: AppFetcherImpl onPackageChanged com.lockie.oyun.
+12-24 05:31:04.121  1763  3039 I AiAiEcho: AppIndexer Package:[com.lockie.oyun] UserProfile:[0] Enabled:[true].
+12-24 05:31:04.121  1763  3039 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.lockie.oyun], userId:[0], reason:[package is updated.].
+12-24 05:32:02.946   549  2339 I ActivityManager: Force stopping com.lockie.oyun appid=10192 user=0: from pid 6029
+12-24 05:32:03.026  1167  1167 D CarrierSvcBindHelper: onHandleForceStop: [com.lockie.oyun]
+12-24 05:32:05.184  6075  6075 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:32:05.190  6075  6075 I AndroidRuntime: Using default boot image
+12-24 05:32:05.190  6075  6075 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:32:05.508  6075  6075 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-24 05:32:05.517  6075  6075 W Monkey  : args: [-p, com.lockie.oyun, -c, android.intent.category.LAUNCHER, 1]
+12-24 05:32:05.518  6075  6075 W Monkey  :  arg: "com.lockie.oyun"
+12-24 05:32:05.521  6075  6075 W Monkey  : data="com.lockie.oyun"
+12-24 05:32:05.615   934   977 V WindowManagerShell: Transition requested: android.os.BinderProxy@31956e5 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=190147 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@461f5ba} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{e707c6b com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:32:05.637   549  1737 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 05:32:05.755   549   583 I ActivityManager: Start proc 6113:com.lockie.oyun/u0a192 for next-top-activity {com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:32:05.779  6113  6113 I com.lockie.oyun: Using CollectorTypeCC GC.
+12-24 05:32:05.780  6113  6113 W com.lockie.oyun: Unexpected CPU variant for x86: x86_64.
+12-24 05:32:05.780  6113  6113 W com.lockie.oyun: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-24 05:32:05.808  6075  6075 I AndroidRuntime: VM exiting with result code 0.
+12-24 05:32:06.172   549  2336 D CoreBackPreview: Window{518f37e u0 Splash Screen com.lockie.oyun}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c6bc418, mPriority=0, mIsAnimationCallback=false}
+12-24 05:32:06.970   549   570 V WindowManager: Sent Transition #9 createdAt=12-24 05:32:05.581 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=190147 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{RemoteToken{55e5ea2 Task{638a155 #8 type=standard A=10192:com.lockie.oyun}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{d4fd733 com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:32:06.971   549   570 V WindowManager:     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{55e5ea2 Task{638a155 #8 type=standard A=10192:com.lockie.oyun}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xa9c1a84 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{3025af0 Task{cfdf836 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xa4930ac sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-24 05:32:08.108  6113  6113 E com.lockie.oyun: Not starting debugger since process cannot load the jdwp agent.
+12-24 05:32:08.230  6113  6113 D nativeloader: Configuring clns-6 for other apk /data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/lib/arm64:/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.lockie.oyun
+12-24 05:32:08.313  6113  6113 V GraphicsEnvironment: ANGLE GameManagerService for com.lockie.oyun: false
+12-24 05:32:08.313  6113  6113 V GraphicsEnvironment: com.lockie.oyun is not listed in per-application setting
+12-24 05:32:08.520  6113  6198 I FA      :   adb shell setprop debug.firebase.analytics.app com.lockie.oyun
+12-24 05:32:08.638  6113  6113 W com.lockie.oyun: type=1400 audit(0.0:51): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=418 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.lockie.oyun
+12-24 05:32:08.990  1167  1167 D CarrierSvcBindHelper: onPackageModified: com.lockie.oyun
+12-24 05:32:09.047  1167  1488 D ImsResolver: maybeAddedImsService, packageName: com.lockie.oyun
+12-24 05:32:09.175   549   581 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:32:09.231  6113  6113 V Unity   : Context Type: GameActivity
+12-24 05:32:09.279  1763  1763 I AiAiEcho: AppFetcherImpl onPackageChanged com.lockie.oyun.
+12-24 05:32:09.283  1763  2722 I AiAiEcho: AppIndexer Package:[com.lockie.oyun] UserProfile:[0] Enabled:[true].
+12-24 05:32:09.283  1763  2722 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.lockie.oyun], userId:[0], reason:[package is updated.].
+12-24 05:32:09.324  6113  6216 I Unity   : UnityApplication::CreateInstance
+12-24 05:32:09.324  6113  6216 I Unity   : GameActivity Package Version '4.4.0'
+12-24 05:32:09.325  6113  6216 I Unity   : Starting Game Loop
+12-24 05:32:09.344  6113  6216 I Unity   : Handle cmd APP_CMD_START(11)
+12-24 05:32:09.355  6113  6216 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-24 05:32:09.392  6113  6216 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-24 05:32:09.422   549   565 D CoreBackPreview: Window{d6def8f u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b319f9b, mPriority=0, mIsAnimationCallback=false}
+12-24 05:32:09.448  6113  6216 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-24 05:32:09.450  6113  6216 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-24 05:32:09.474  6113  6216 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-24 05:32:09.704  6113  6216 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-24 05:32:09.704  6113  6216 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+12-24 05:32:09.904   549   570 W system_server: Failed to determine oat file name for dex location /data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.apk: Dalvik cache directory does not exist
+12-24 05:32:09.904   549   570 W ziparchive: Unable to open '/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.dm': No such file or directory
+12-24 05:32:09.963   549   570 I ActivityTaskManager: Displayed com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity for user 0: +4s326ms
+12-24 05:32:12.062   549   564 D CoreBackPreview: Window{518f37e u0 Splash Screen com.lockie.oyun}: Setting back callback null
+12-24 05:32:12.077   549  2338 W InputManager-JNI: Input channel object '518f37e Splash Screen com.lockie.oyun (client)' was disposed without first being removed with the input manager!
+12-24 05:32:12.906  6113  6216 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.apk"],nativeLibraryDirectories=[/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/lib/arm64, /data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+12-24 05:32:13.082  6113  6216 I Unity   : SystemInfo CPU = x86-64, Cores = 1, Memory = 3921mb
+12-24 05:32:13.083  6113  6216 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+12-24 05:32:13.095  6113  6216 I Unity   : ApplicationInfo 'com.lockie.oyun', Version '1.1.0', Min API Level '26', Target API Level '36'
+12-24 05:32:13.095  6113  6216 I Unity   : Built from '6000.6/staging' branch, Version '6000.6.3f1 (45d8eee7de74)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+12-24 05:32:13.098  6113  6216 I Unity   : Device Model 'Google sdk_gphone64_x86_64', OS 'Android OS 14 (API 34)'
+12-24 05:32:14.931  6113  6266 D ProfileInstaller: Installing profile for com.lockie.oyun
+12-24 05:32:15.881  6113  6216 I Unity   : Company Name: ZORBIQ Games
+12-24 05:32:15.881  6113  6216 I Unity   : Product Name: Lockie
+12-24 05:32:16.039  6113  6216 D vulkan  : searching for layers in '/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/lib/arm64'
+12-24 05:32:16.039  6113  6216 D vulkan  : searching for layers in '/data/app/~~w3s72Fz8Zjhe3jr8otoe6Q==/com.lockie.oyun-SAbrV4TDNsm2C8hkEzfWHQ==/base.apk!/lib/arm64-v8a'
+12-24 05:32:16.267   549   564 D CoreBackPreview: Window{b0a9001 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1f022c, mPriority=0, mIsAnimationCallback=false}
+12-24 05:32:20.720  1212  1212 I ContentCaptureHelper: Setting logging level to DEBUG
