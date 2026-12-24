@@ -13,12 +13,16 @@ sleep 20; cat emu.txt; pgrep -f qemu-system || { emulator -list-avds; ls -R ~/.a
 timeout 240 adb wait-for-device || { tail -40 emu.txt; exit 1; }; for i in $(seq 90); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 2; done
 adb shell getprop ro.product.cpu.abilist; adb shell wm size
 adb install -r -g universal.apk; adb shell dumpsys package com.lockie.oyun | grep -E "versionCode|versionName"
+adb shell settings put secure immersive_mode_confirmations confirmed; adb shell settings put global hide_error_dialogs 1; sleep 40
 adb logcat -c; adb logcat -G 8M
 adb shell monkey -p com.lockie.oyun -c android.intent.category.LAUNCHER 1
 sh(){ adb exec-out screencap -p > o/$1.png; }
-for t in 05 10 20 35 60 90; do while [ $SECONDS -lt $((${B:=$SECONDS}+10#$t)) ]; do sleep 1; done; sh a$t; done
+gec(){ for i in $(seq 25); do adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1; b=$(adb shell cat /sdcard/u.xml | tr '>' '\n' | grep -i 'text="continue"' | grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]' | tr -c '0-9\n' ' ')
+ [ -n "$b" ] && { set -- $b; adb shell input tap $((($1+$3)/2)) $((($2+$4)/2)); return; }; sleep 2; done; adb shell input tap 852 1448; }
+gec
+for t in 05 15 30 50 75 100; do while [ $SECONDS -lt $((${B:=$SECONDS}+10#$t)) ]; do sleep 1; done; sh a$t; done
 adb shell pidof com.lockie.oyun
-adb shell am force-stop com.lockie.oyun; sleep 2; adb shell monkey -p com.lockie.oyun -c android.intent.category.LAUNCHER 1; sleep 40; sh ikinci
+adb shell am force-stop com.lockie.oyun; sleep 2; adb shell monkey -p com.lockie.oyun -c android.intent.category.LAUNCHER 1; gec; sleep 50; sh ikinci
 adb shell pidof com.lockie.oyun
 adb logcat -d > tam.txt; grep -E "Unity|AndroidRuntime|DEBUG|lockie|zorbiq" tam.txt | head -c 900000 > o/unity.txt
 tail -c 200000 tam.txt > o/tam_son.txt; tail -20 emu.txt

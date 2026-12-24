@@ -27,4 +27,4 @@ jobs:
         run: |
           mkdir -p o; cd o; git init -q -b s; git add -A
           git -c user.name=ci -c user.email=ci@localhost commit -qm sonuc --allow-empty
-          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc2-${{ matrix.paket }}
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc3-${{ matrix.paket }}
