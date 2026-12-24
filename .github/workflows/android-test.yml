@@ -1,0 +1,29 @@
+name: Android açılış testi
+on:
+  push:
+    branches: [android-test]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        paket: [eski, yeni]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paket
+        id: p
+        run: |
+          if ls aab/${{ matrix.paket }}.part* >/dev/null 2>&1; then cat aab/${{ matrix.paket }}.part* > a.aab; echo "var=1" >> $GITHUB_OUTPUT; ls -l a.aab; fi
+      - name: Emülatör ve açılış
+        if: steps.p.outputs.var == '1'
+        run: bash test.sh
+      - name: Sonuç
+        if: always() && steps.p.outputs.var == '1'
+        run: |
+          mkdir -p o; cd o; git init -q -b s; git add -A
+          git -c user.name=ci -c user.email=ci@localhost commit -qm sonuc --allow-empty
+          git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git s:android-sonuc-${{ matrix.paket }}
