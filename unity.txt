@@ -1,0 +1,324 @@
+12-24 05:37:19.734  4960  4960 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:37:19.766  4960  4960 I AndroidRuntime: Using default boot image
+12-24 05:37:19.766  4960  4960 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:37:20.272  4960  4960 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-24 05:37:20.273  4960  4960 W Monkey  : args: [-p, com.lockie.oyun, -c, android.intent.category.LAUNCHER, 1]
+12-24 05:37:20.279  4960  4960 W Monkey  :  arg: "com.lockie.oyun"
+12-24 05:37:20.279  4960  4960 W Monkey  : data="com.lockie.oyun"
+12-24 05:37:20.905  3611  3666 V WindowManagerShell: Transition requested: android.os.BinderProxy@83f4058 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=134791 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@49965b1} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{a326a96 com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:37:20.922   558  1959 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 05:37:21.087  3611  3746 D nativeloader: Configuring clns-7 for other apk . target_sdk_version=36, uses_libraries=, library_path=/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64:/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-24 05:37:21.091   558   590 I ActivityManager: Start proc 5006:com.lockie.oyun/u0a192 for next-top-activity {com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:37:21.169  5006  5006 I com.lockie.oyun: Using CollectorTypeCC GC.
+12-24 05:37:21.170  5006  5006 W com.lockie.oyun: Unexpected CPU variant for x86: x86_64.
+12-24 05:37:21.170  5006  5006 W com.lockie.oyun: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-24 05:37:21.173   558  2226 D CoreBackPreview: Window{b9e587e u0 Splash Screen com.lockie.oyun}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b8bf771, mPriority=0, mIsAnimationCallback=false}
+12-24 05:37:21.180  4960  4960 I AndroidRuntime: VM exiting with result code 0.
+12-24 05:37:22.109  5006  5006 E com.lockie.oyun: Not starting debugger since process cannot load the jdwp agent.
+12-24 05:37:22.128  5012  5012 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:37:22.144  5012  5012 I AndroidRuntime: Using default boot image
+12-24 05:37:22.144  5012  5012 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:37:22.345   558   577 V WindowManager: Sent Transition #10 createdAt=12-24 05:37:20.755 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=134791 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{RemoteToken{f431196 Task{23696e0 #11 type=standard A=10192:com.lockie.oyun}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{eee6117 com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:37:22.349   558   577 V WindowManager:     info={id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f431196 Task{23696e0 #11 type=standard A=10192:com.lockie.oyun}}} m=OPEN f=NONE leash=Surface(name=Task=11)/@0xccb3840 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{bde8904 Task{20f7315 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf032c8b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-24 05:37:23.041  5006  5006 D nativeloader: Configuring clns-6 for other apk /data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64:/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.lockie.oyun
+12-24 05:37:23.236  5012  5012 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:37:23.295  5006  5006 V GraphicsEnvironment: ANGLE GameManagerService for com.lockie.oyun: false
+12-24 05:37:23.295  5006  5006 V GraphicsEnvironment: com.lockie.oyun is not listed in per-application setting
+12-24 05:37:24.379  5012  5012 D AndroidRuntime: Shutting down VM
+12-24 05:37:24.471  5006  5006 W com.lockie.oyun: type=1400 audit(0.0:23): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=419 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.lockie.oyun
+12-24 05:37:24.894  5006  5105 I FA      :   adb shell setprop debug.firebase.analytics.app com.lockie.oyun
+12-24 05:37:25.141  1173  1173 D CarrierSvcBindHelper: onPackageModified: com.lockie.oyun
+12-24 05:37:25.572  5006  5006 V Unity   : Context Type: GameActivity
+12-24 05:37:25.838  1173  1449 D ImsResolver: maybeAddedImsService, packageName: com.lockie.oyun
+12-24 05:37:25.983  5006  5132 I Unity   : UnityApplication::CreateInstance
+12-24 05:37:25.983  5006  5132 I Unity   : GameActivity Package Version '4.4.0'
+12-24 05:37:25.998  5006  5132 I Unity   : Starting Game Loop
+12-24 05:37:26.022  5006  5132 I Unity   : Handle cmd APP_CMD_START(11)
+12-24 05:37:26.049  5006  5132 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-24 05:37:26.135  5006  5132 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-24 05:37:26.261   558  2613 D CoreBackPreview: Window{fd0c255 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@37e14e7, mPriority=0, mIsAnimationCallback=false}
+12-24 05:37:26.339  5006  5132 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-24 05:37:26.345  5006  5132 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-24 05:37:26.469   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:26.587  5006  5132 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-24 05:37:26.587  5006  5132 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+12-24 05:37:26.893   558   577 W system_server: Failed to determine oat file name for dex location /data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk: Dalvik cache directory does not exist
+12-24 05:37:26.893   558   577 W ziparchive: Unable to open '/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.dm': No such file or directory
+12-24 05:37:26.904   558   577 I ActivityTaskManager: Displayed com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity for user 0: +6s250ms
+12-24 05:37:27.462   558  2141 I ImeTracker: com.lockie.oyun:637aeaf9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 05:37:27.463   558  2141 I ImeTracker: com.lockie.oyun:637aeaf9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 05:37:27.521  1677  1677 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lockie.oyun fieldId=0 fieldName=null extras=null}, false)
+12-24 05:37:28.239  5158  5158 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:37:28.261  5158  5158 I AndroidRuntime: Using default boot image
+12-24 05:37:28.261  5158  5158 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:37:28.522   558  2007 W InputManager-JNI: Input channel object 'b9e587e Splash Screen com.lockie.oyun (client)' was disposed without first being removed with the input manager!
+12-24 05:37:28.568   558   571 D CoreBackPreview: Window{b9e587e u0 Splash Screen com.lockie.oyun EXITING}: Setting back callback null
+12-24 05:37:29.126  5158  5158 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:37:29.340  5006  5132 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk"],nativeLibraryDirectories=[/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64, /data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+12-24 05:37:29.394  5006  5132 I Unity   : SystemInfo CPU = x86-64, Cores = 1, Memory = 3921mb
+12-24 05:37:29.394  5006  5132 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+12-24 05:37:29.431  5006  5132 I Unity   : ApplicationInfo 'com.lockie.oyun', Version '1.1.0', Min API Level '26', Target API Level '36'
+12-24 05:37:29.452  5006  5132 I Unity   : Built from '6000.6/staging' branch, Version '6000.6.3f1 (45d8eee7de74)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+12-24 05:37:29.458  5006  5132 I Unity   : Device Model 'Google sdk_gphone64_x86_64', OS 'Android OS 14 (API 34)'
+12-24 05:37:31.354  5006  5132 I Unity   : Company Name: ZORBIQ Games
+12-24 05:37:31.354  5006  5132 I Unity   : Product Name: Lockie
+12-24 05:37:31.424  5158  5158 D AndroidRuntime: Shutting down VM
+12-24 05:37:31.637  5006  5236 D ProfileInstaller: Installing profile for com.lockie.oyun
+12-24 05:37:31.683  5006  5132 D vulkan  : searching for layers in '/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64'
+12-24 05:37:31.683  5006  5132 D vulkan  : searching for layers in '/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a'
+12-24 05:37:31.934   558  2259 D CoreBackPreview: Window{54914f5 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ab4e518, mPriority=0, mIsAnimationCallback=false}
+12-24 05:37:32.177   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:33.153   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:33.297   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:34.170   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:35.094  5257  5257 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:37:35.106  5257  5257 I AndroidRuntime: Using default boot image
+12-24 05:37:35.106  5257  5257 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:37:35.578  5257  5257 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:37:35.939   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:36.036   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:36.561   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:36.626   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:36.756  5257  5257 D AndroidRuntime: Shutting down VM
+12-24 05:37:37.570   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:37.590   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:38.202   558  2788 D CoreBackPreview: Window{54914f5 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback null
+12-24 05:37:38.202   558  2788 W InputManager-JNI: Input channel object '54914f5 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+12-24 05:37:38.230   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:38.335   558  2165 D CoreBackPreview: Window{ed93ecc u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fd5902a, mPriority=0, mIsAnimationCallback=false}
+12-24 05:37:42.657  1677  1677 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lockie.oyun fieldId=0 fieldName=null extras=null}, true)
+12-24 05:37:42.774  1730  1730 I AiAiEcho: AppFetcherImpl onPackageChanged com.lockie.oyun.
+12-24 05:37:42.817  1730  2812 I AiAiEcho: AppIndexer Package:[com.lockie.oyun] UserProfile:[0] Enabled:[true].
+12-24 05:37:42.817  1730  2812 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.lockie.oyun], userId:[0], reason:[package is updated.].
+12-24 05:37:44.554   558   580 I BLASTSyncEngine: Unfinished container: Task{23696e0 #11 type=standard A=10192:com.lockie.oyun}
+12-24 05:37:44.722  1223  1223 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 05:37:45.160   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:47.758   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:47.793   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:50.125   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:37:50.275  5006  5033 W com.lockie.oyun: Cleared Reference was only reachable from finalizer (only reported once)
+12-24 05:37:50.281  5006  5033 I com.lockie.oyun: Background concurrent copying GC freed 37860(2107KB) AllocSpace objects, 16(832KB) LOS objects, 49% free, 3638KB/7277KB, paused 38us,11us total 152.659ms
+12-24 05:38:00.452   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:38:00.869   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:38:16.162   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:38:50.400   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:38:51.787   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:38:52.320   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:39:20.205   558  1005 I ActivityManager: Force stopping com.lockie.oyun appid=10192 user=0: from pid 6587
+12-24 05:39:20.206   558  1005 I ActivityManager: Killing 5006:com.lockie.oyun/u0a192 (adj 0): stop com.lockie.oyun due to from pid 6587
+12-24 05:39:20.209   558  1005 W ActivityTaskManager: Force removing ActivityRecord{cd06829 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity t11 f}}: app died, no saved state
+12-24 05:39:20.216   558  1005 W InputManager-JNI: Input channel object 'Letterbox_fullWindow_ActivityRecord{cd06829 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity t11} (client)' was disposed without first being removed with the input manager!
+12-24 05:39:20.224  3611  3666 V WindowManagerShell: Transition requested: android.os.BinderProxy@eddc448 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=0 lastActiveTime=136281 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@deab2e1} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:39:20.365   558  2165 I ImeTracker: com.lockie.oyun:21cd15a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-24 05:39:20.369   558  2165 I ImeTracker: com.lockie.oyun:21cd15a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 05:39:20.403   558  2613 I WindowManager: WIN DEATH: Window{fd0c255 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:39:20.403   558  2613 W InputManager-JNI: Input channel object 'fd0c255 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+12-24 05:39:20.404   558   571 I WindowManager: WIN DEATH: Window{ed93ecc u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:39:20.404   558   571 W InputManager-JNI: Input channel object 'ed93ecc com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+12-24 05:39:20.424   558  1008 V ActivityManager: Got obituary of 5006:com.lockie.oyun
+12-24 05:39:20.521  1173  1173 D CarrierSvcBindHelper: onHandleForceStop: [com.lockie.oyun]
+12-24 05:39:20.609   558   581 W WindowManager: Failed to deliver inset control state change to w=Window{fd0c255 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity EXITING}
+12-24 05:39:21.788   558   577 V WindowManager: Sent Transition #12 createdAt=12-24 05:39:20.209 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=0 lastActiveTime=136281 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{RemoteToken{f431196 Task{23696e0 #11 type=standard A=10192:com.lockie.oyun}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:39:21.788   558   577 V WindowManager:     info={id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{f431196 Task{23696e0 #11 type=standard A=10192:com.lockie.oyun}}} m=CLOSE f=NONE leash=Surface(name=Task=11)/@0xccb3840 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{bde8904 Task{20f7315 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf032c8b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{cd7bc2e token=android.os.Binder@8911ea9})/@0x3ac7b1a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-24 05:39:22.055   558   636 W WindowManager: Exception thrown during dispatchAppVisibility Window{ed93ecc u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity EXITING}
+12-24 05:39:22.067   558   636 W WindowManager: Exception thrown during dispatchAppVisibility Window{fd0c255 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity EXITING}
+12-24 05:39:23.090  6626  6626 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:23.125  6626  6626 I AndroidRuntime: Using default boot image
+12-24 05:39:23.125  6626  6626 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:23.989  6626  6626 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-24 05:39:23.995  6626  6626 W Monkey  : args: [-p, com.lockie.oyun, -c, android.intent.category.LAUNCHER, 1]
+12-24 05:39:23.998  6626  6626 W Monkey  :  arg: "com.lockie.oyun"
+12-24 05:39:23.998  6626  6626 W Monkey  : data="com.lockie.oyun"
+12-24 05:39:24.295   558  1672 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 05:39:24.366   558   590 I ActivityManager: Start proc 6686:com.lockie.oyun/u0a192 for next-top-activity {com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:39:24.383  3611  3666 V WindowManagerShell: Transition requested: android.os.BinderProxy@70da5bb TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=258169 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2f0bad8} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{47d8e31 com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:39:24.409   558  2141 D CoreBackPreview: Window{f68adc9 u0 Splash Screen com.lockie.oyun}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6834d01, mPriority=0, mIsAnimationCallback=false}
+12-24 05:39:24.411  6686  6686 I com.lockie.oyun: Using CollectorTypeCC GC.
+12-24 05:39:24.412  6686  6686 W com.lockie.oyun: Unexpected CPU variant for x86: x86_64.
+12-24 05:39:24.412  6686  6686 W com.lockie.oyun: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-24 05:39:24.419  6626  6626 I AndroidRuntime: VM exiting with result code 0.
+12-24 05:39:25.316  6690  6690 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:25.337  6690  6690 I AndroidRuntime: Using default boot image
+12-24 05:39:25.337  6690  6690 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:25.552   558   577 V WindowManager: Sent Transition #13 createdAt=12-24 05:39:24.156 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=258169 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{RemoteToken{6de71fa Task{4af4da3 #12 type=standard A=10192:com.lockie.oyun}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{4cce3ab com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:39:25.606   558   577 V WindowManager:     info={id=13 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6de71fa Task{4af4da3 #12 type=standard A=10192:com.lockie.oyun}}} m=OPEN f=NONE leash=Surface(name=Task=12)/@0xaa2bcf0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{bde8904 Task{20f7315 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf032c8b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-24 05:39:25.737  6686  6686 E com.lockie.oyun: Not starting debugger since process cannot load the jdwp agent.
+12-24 05:39:25.859  6686  6686 D nativeloader: Configuring clns-6 for other apk /data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64:/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.lockie.oyun
+12-24 05:39:26.196  6686  6686 V GraphicsEnvironment: ANGLE GameManagerService for com.lockie.oyun: false
+12-24 05:39:26.197  6686  6686 V GraphicsEnvironment: com.lockie.oyun is not listed in per-application setting
+12-24 05:39:26.229  6690  6690 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:26.755  6686  6686 W com.lockie.oyun: type=1400 audit(0.0:62): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=419 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.lockie.oyun
+12-24 05:39:27.173  6686  6789 I FA      :   adb shell setprop debug.firebase.analytics.app com.lockie.oyun
+12-24 05:39:27.257  6686  6686 V Unity   : Context Type: GameActivity
+12-24 05:39:27.342  6686  6803 I Unity   : UnityApplication::CreateInstance
+12-24 05:39:27.343  6686  6803 I Unity   : GameActivity Package Version '4.4.0'
+12-24 05:39:27.357  6686  6803 I Unity   : Starting Game Loop
+12-24 05:39:27.362  6686  6803 I Unity   : Handle cmd APP_CMD_START(11)
+12-24 05:39:27.370  6686  6803 I Unity   : Handle cmd APP_CMD_RESUME(12)
+12-24 05:39:27.396  6686  6803 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-24 05:39:27.414   558  1008 D CoreBackPreview: Window{15565d7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9dc563a, mPriority=0, mIsAnimationCallback=false}
+12-24 05:39:27.432  6686  6803 I Unity   : Handle cmd APP_CMD_WINDOW_INSETS_CHANGED(17)
+12-24 05:39:27.433  6686  6803 I Unity   : Handle cmd APP_CMD_CONTENT_RECT_CHANGED(5)
+12-24 05:39:27.490  6686  6803 I Unity   : Handle cmd APP_CMD_INIT_WINDOW(1)
+12-24 05:39:27.887   558   577 W system_server: Failed to determine oat file name for dex location /data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk: Dalvik cache directory does not exist
+12-24 05:39:27.891   558   577 W ziparchive: Unable to open '/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.dm': No such file or directory
+12-24 05:39:27.892   558   577 I ActivityTaskManager: Displayed com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity for user 0: +3s761ms
+12-24 05:39:27.991  6686  6803 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+12-24 05:39:27.991  6686  6803 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+12-24 05:39:28.790   558  2613 I ImeTracker: com.lockie.oyun:9203645b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-24 05:39:28.790   558  2613 I ImeTracker: com.lockie.oyun:9203645b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 05:39:28.827  1677  1677 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.lockie.oyun fieldId=0 fieldName=null extras=null}, false)
+12-24 05:39:29.158  6690  6690 D AndroidRuntime: Shutting down VM
+12-24 05:39:30.120  6686  6803 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk"],nativeLibraryDirectories=[/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64, /data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+12-24 05:39:30.156  6686  6803 I Unity   : SystemInfo CPU = x86-64, Cores = 1, Memory = 3921mb
+12-24 05:39:30.162  6686  6803 I Unity   : SystemInfo ARM big.LITTLE configuration: 1 big (mask: 0x2), 0 little (mask: 0x0)
+12-24 05:39:30.163  6686  6803 I Unity   : ApplicationInfo 'com.lockie.oyun', Version '1.1.0', Min API Level '26', Target API Level '36'
+12-24 05:39:30.163  6686  6803 I Unity   : Built from '6000.6/staging' branch, Version '6000.6.3f1 (45d8eee7de74)', Build type 'Release', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+12-24 05:39:30.170  6686  6803 I Unity   : Device Model 'Google sdk_gphone64_x86_64', OS 'Android OS 14 (API 34)'
+12-24 05:39:30.813   558  1959 W InputManager-JNI: Input channel object 'f68adc9 Splash Screen com.lockie.oyun (client)' was disposed without first being removed with the input manager!
+12-24 05:39:30.818   558  2141 D CoreBackPreview: Window{f68adc9 u0 Splash Screen com.lockie.oyun EXITING}: Setting back callback null
+12-24 05:39:31.785  6686  6803 I Unity   : Company Name: ZORBIQ Games
+12-24 05:39:31.785  6686  6803 I Unity   : Product Name: Lockie
+12-24 05:39:31.851  6686  6803 D vulkan  : searching for layers in '/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/lib/arm64'
+12-24 05:39:31.851  6686  6803 D vulkan  : searching for layers in '/data/app/~~VJ6A20lpc2ab_Bi9tpxPqA==/com.lockie.oyun-Eyiyj1Xo7jN1-bzf5dPeIw==/base.apk!/lib/arm64-v8a'
+12-24 05:39:31.990   558  2613 D CoreBackPreview: Window{8b97df7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@20556cd, mPriority=0, mIsAnimationCallback=false}
+12-24 05:39:33.379  6686  6899 D ProfileInstaller: Installing profile for com.lockie.oyun
+12-24 05:39:33.531  6896  6896 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:33.556  6896  6896 I AndroidRuntime: Using default boot image
+12-24 05:39:33.561  6896  6896 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:34.351  6896  6896 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:35.558  6896  6896 D AndroidRuntime: Shutting down VM
+12-24 05:39:38.735  7010  7010 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:38.741  7010  7010 I AndroidRuntime: Using default boot image
+12-24 05:39:38.742  7010  7010 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:38.938  7010  7010 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:40.028  7010  7010 D AndroidRuntime: Shutting down VM
+12-24 05:39:43.143  7034  7034 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:43.149  7034  7034 I AndroidRuntime: Using default boot image
+12-24 05:39:43.149  7034  7034 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:43.422  7034  7034 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:44.570  7034  7034 D AndroidRuntime: Shutting down VM
+12-24 05:39:47.784  7164  7164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:47.790  7164  7164 I AndroidRuntime: Using default boot image
+12-24 05:39:47.791  7164  7164 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:48.041  7164  7164 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:49.221  7164  7164 D AndroidRuntime: Shutting down VM
+12-24 05:39:52.754  7231  7231 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:52.773  7231  7231 I AndroidRuntime: Using default boot image
+12-24 05:39:52.773  7231  7231 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:53.276  7231  7231 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:53.554  6686  6725 I com.lockie.oyun: Background concurrent copying GC freed 30646(1562KB) AllocSpace objects, 8(160KB) LOS objects, 49% free, 3094KB/6189KB, paused 38us,9us total 181.164ms
+12-24 05:39:54.451  7231  7231 D AndroidRuntime: Shutting down VM
+12-24 05:39:57.765  7258  7258 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:39:57.772  7258  7258 I AndroidRuntime: Using default boot image
+12-24 05:39:57.772  7258  7258 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:39:57.964  7258  7258 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:39:58.996  7258  7258 D AndroidRuntime: Shutting down VM
+12-24 05:40:02.042  7290  7290 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:02.049  7290  7290 I AndroidRuntime: Using default boot image
+12-24 05:40:02.049  7290  7290 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:02.240  7290  7290 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:03.303  7290  7290 D AndroidRuntime: Shutting down VM
+12-24 05:40:06.523  7376  7376 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:06.535  7376  7376 I AndroidRuntime: Using default boot image
+12-24 05:40:06.535  7376  7376 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:06.871  7376  7376 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:07.926  7376  7376 D AndroidRuntime: Shutting down VM
+12-24 05:40:11.295   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:40:11.335  1223  1223 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 05:40:11.461  7436  7436 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:11.479  7436  7436 I AndroidRuntime: Using default boot image
+12-24 05:40:11.479  7436  7436 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:11.876  7436  7436 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:12.984  7436  7436 D AndroidRuntime: Shutting down VM
+12-24 05:40:13.922  1223  1223 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 05:40:13.927   558   588 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.lockie.oyun/com.lockie.widget.LockieWidgetProvider} won't be persisted.
+12-24 05:40:16.141  7510  7510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:16.148  7510  7510 I AndroidRuntime: Using default boot image
+12-24 05:40:16.149  7510  7510 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:16.284  7510  7510 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:17.342  7510  7510 D AndroidRuntime: Shutting down VM
+12-24 05:40:20.286  7539  7539 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:20.290  7539  7539 I AndroidRuntime: Using default boot image
+12-24 05:40:20.290  7539  7539 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:20.393  7539  7539 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:21.436  7539  7539 D AndroidRuntime: Shutting down VM
+12-24 05:40:24.391  7563  7563 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:24.396  7563  7563 I AndroidRuntime: Using default boot image
+12-24 05:40:24.396  7563  7563 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:24.492  7563  7563 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:25.516  7563  7563 D AndroidRuntime: Shutting down VM
+12-24 05:40:28.477  7582  7582 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:28.482  7582  7582 I AndroidRuntime: Using default boot image
+12-24 05:40:28.482  7582  7582 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:28.575  7582  7582 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:29.602  7582  7582 D AndroidRuntime: Shutting down VM
+12-24 05:40:32.581  7602  7602 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:32.585  7602  7602 I AndroidRuntime: Using default boot image
+12-24 05:40:32.585  7602  7602 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:32.680  7602  7602 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:33.714  7602  7602 D AndroidRuntime: Shutting down VM
+12-24 05:40:36.664  7621  7621 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:36.668  7621  7621 I AndroidRuntime: Using default boot image
+12-24 05:40:36.668  7621  7621 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:36.765  7621  7621 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:37.815  7621  7621 D AndroidRuntime: Shutting down VM
+12-24 05:40:40.783  7640  7640 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:40.787  7640  7640 I AndroidRuntime: Using default boot image
+12-24 05:40:40.787  7640  7640 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:40.880  7640  7640 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:41.928  7640  7640 D AndroidRuntime: Shutting down VM
+12-24 05:40:44.940  7665  7665 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:44.945  7665  7665 I AndroidRuntime: Using default boot image
+12-24 05:40:44.945  7665  7665 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:45.040  7665  7665 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:46.066  7665  7665 D AndroidRuntime: Shutting down VM
+12-24 05:40:49.070  7703  7703 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:49.075  7703  7703 I AndroidRuntime: Using default boot image
+12-24 05:40:49.075  7703  7703 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:49.166  7703  7703 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:50.222  7703  7703 D AndroidRuntime: Shutting down VM
+12-24 05:40:53.195  7723  7723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:53.200  7723  7723 I AndroidRuntime: Using default boot image
+12-24 05:40:53.200  7723  7723 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:53.297  7723  7723 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:54.329  7723  7723 D AndroidRuntime: Shutting down VM
+12-24 05:40:57.290  7743  7743 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:40:57.294  7743  7743 I AndroidRuntime: Using default boot image
+12-24 05:40:57.294  7743  7743 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:40:57.390  7743  7743 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:40:58.420  7743  7743 D AndroidRuntime: Shutting down VM
+12-24 05:41:01.404  7762  7762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:41:01.408  7762  7762 I AndroidRuntime: Using default boot image
+12-24 05:41:01.408  7762  7762 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:41:01.508  7762  7762 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:41:02.541  7762  7762 D AndroidRuntime: Shutting down VM
+12-24 05:41:05.484  7781  7781 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:41:05.488  7781  7781 I AndroidRuntime: Using default boot image
+12-24 05:41:05.488  7781  7781 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:41:05.600  7781  7781 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:41:06.640  7781  7781 D AndroidRuntime: Shutting down VM
+12-24 05:41:09.615  7805  7805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:41:09.620  7805  7805 I AndroidRuntime: Using default boot image
+12-24 05:41:09.620  7805  7805 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:41:09.737  7805  7805 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:41:10.788  7805  7805 D AndroidRuntime: Shutting down VM
+12-24 05:41:13.767  7826  7826 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-24 05:41:13.771  7826  7826 I AndroidRuntime: Using default boot image
+12-24 05:41:13.771  7826  7826 I AndroidRuntime: Leaving lock profiling enabled
+12-24 05:41:13.865  7826  7826 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-24 05:41:14.901  7826  7826 D AndroidRuntime: Shutting down VM
+12-24 05:41:17.886   558  1008 I ActivityManager: Process com.lockie.oyun (pid 6686) has died: fg  TOP 
+12-24 05:41:17.886   558  1005 I WindowManager: WIN DEATH: Window{15565d7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:41:17.887   558  1005 W InputManager-JNI: Input channel object '15565d7 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+12-24 05:41:17.887   558   648 I ImeTracker: com.lockie.oyun:1e29e470: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-24 05:41:17.888   558   648 I ImeTracker: com.lockie.oyun:1e29e470: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-24 05:41:17.905   558  1005 W WindowManager: Failed to deliver inset control state change to w=Window{8b97df7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:41:17.919   558  1005 W WindowManager: Failed to report 'resized' to Window{8b97df7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} due to android.os.DeadObjectException
+12-24 05:41:17.920   558  1008 W ActivityTaskManager: Force removing ActivityRecord{6b0e8d2 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity t12}: app died, no saved state
+12-24 05:41:17.922  3611  3666 V WindowManagerShell: Transition requested: android.os.BinderProxy@4244ad4 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=259684 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@638a47d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{dea4f72 com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:41:18.015   558  2007 I WindowManager: WIN DEATH: Window{8b97df7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity}
+12-24 05:41:18.015   558  2007 W InputManager-JNI: Input channel object '8b97df7 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity (client)' was disposed without first being removed with the input manager!
+12-24 05:41:18.053   558   581 W WindowManager: Failed to deliver inset control state change to w=Window{8b97df7 u0 com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity EXITING}
+12-24 05:41:18.544   558   577 V WindowManager: Sent Transition #14 createdAt=12-24 05:41:17.920 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity } baseActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} topActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} origActivity=null realActivity=ComponentInfo{com.lockie.oyun/com.unity3d.player.UnityPlayerGameActivity} numActivities=1 lastActiveTime=259684 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=400 minHeight=300 defaultMinSize=220 token=WCT{RemoteToken{6de71fa Task{4af4da3 #12 type=standard A=10192:com.lockie.oyun}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{4cce3ab com.unity3d.player.UnityPlayerGameActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-24 05:41:18.544   558   577 V WindowManager:     info={id=14 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{6de71fa Task{4af4da3 #12 type=standard A=10192:com.lockie.oyun}}} m=CLOSE f=NONE leash=Surface(name=Task=12)/@0xaa2bcf0 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{bde8904 Task{20f7315 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xf032c8b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{cd7bc2e token=android.os.Binder@8911ea9})/@0x3ac7b1a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}

@@ -1,0 +1,927 @@
++ S=/usr/local/lib/android/sdk
+++ tail -1
+++ ls -d /usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ export PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/lib/android/sdk/emulator:/usr/local/lib/android/sdk/platform-tools:/usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/lib/android/sdk/emulator:/usr/local/lib/android/sdk/platform-tools:/usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ export ANDROID_AVD_HOME=/home/runner/.android/avd
++ ANDROID_AVD_HOME=/home/runner/.android/avd
++ mkdir -p /home/runner/.android/avd
++ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root        72G   59G   13G  83% /
++ sudo chmod 666 /dev/kvm
++ ls -l /dev/kvm
+crw-rw-rw- 1 root kvm 10, 232 Dec 24 05:31 /dev/kvm
++ curl -sLo bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
++ yes
++ sdkmanager emulator platform-tools 'system-images;android-34;google_apis;x86_64'
+yes: standard output: Broken pipe
++ echo no
++ avdmanager create avd -n t -k 'system-images;android-34;google_apis;x86_64' -d pixel_6 --force
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
++ wait %1
++ keytool -genkeypair -keystore d.jks -alias d -storepass android -keypass android -keyalg RSA -dname CN=d -validity 100
++ java -jar bt.jar build-apks --bundle=a.aab --output=a.apks --mode=universal --ks=d.jks --ks-key-alias=d --ks-pass=pass:android --key-pass=pass:android
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/home/runner/work/lockie-ios/lockie-ios/bt.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
++ unzip -oq a.apks universal.apk
++ sleep 20
++ emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4
++ cat emu.txt
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath /usr/local/lib/android/sdk/system-images/android-34/google_apis/x86_64/
+INFO         | Saving last run QEMU version for the AVD to 2
+##############################################################################
+##                        WARNING - ACTION REQUIRED                         ##
+##  Consider using the '-metrics-collection' flag to help improve the       ##
+##  emulator by sending anonymized usage data. Or use the '-no-metrics'     ##
+##  flag to bypass this warning and turn off the metrics collection.        ##
+##  In a future release this warning will turn into a one-time blocking     ##
+##  prompt to ask for explicit user input regarding metrics collection.     ##
+##                                                                          ##
+##  Please see '-help-metrics-collection' for more details. You can use     ##
+##  '-metrics-to-file' or '-metrics-to-console' flags to see what type of   ##
+##  data is being collected by emulator as part of usage statistics.        ##
+##############################################################################
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_init: vulkan_mode_selected:swiftshader gles_mode_selected:swiftshader
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `t` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU compatibility checks are not required
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Warning: AVD 't' will run more smoothly with 4 CPU cores (currently using 2)
+USER_WARNING | AVD 't' will run more smoothly with 4 CPU cores (currently using 2).
+WARNING      | Feature QuickbootFileBacked is disabled due to stability issues, if you really want that, the environment variable ANDROID_EMU_FORCE_QUICKBOOT_FILE_BACKED need to set to 1
+ERROR        | Unable to connect to adb daemon on port: 5037
+INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 2383
+INFO         | Initializing gfxstream backend
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         | 
+INFO         | initIcdPaths: ICD set to 'swiftshader', using Swiftshader ICD
+INFO         | Setting ICD filenames for the loader = /usr/local/lib/android/sdk/emulator/lib64/vulkan/vk_swiftshader_icd.json
+INFO         | SharedLibrary::open for [/usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/lib64/vulkan/libvulkan.so]
+INFO         | SharedLibrary::open for [/usr/local/lib/android/sdk/emulator/qemu/linux-x86_64/lib64/vulkan/libvulkan.so.1]
+INFO         | SharedLibrary::open for [/usr/local/lib/android/sdk/emulator/lib64/vulkan/libvulkan.so]
+INFO         | Added library: /usr/local/lib/android/sdk/emulator/lib64/vulkan/libvulkan.so
+INFO         | Selecting Vulkan device: SwiftShader Device (Subzero), Version: 1.3.0
+INFO         | Using Vulkan externalMemoryMode: OpaqueFd for VkEmulation
+INFO         | Format VK_FORMAT_G10X6_B10X6R10X6_2PLANE_422_UNORM_3PACK16 does not support YCbCr sampler conversion
+INFO         | SharedLibrary::open for [libX11]
+WARNING      | Could not open libX11.so, try libX11.so.6
+INFO         | SharedLibrary::open for [libX11.so.6]
+INFO         | SharedLibrary::open for [libX11-xcb]
+WARNING      | Could not open libX11-xcb.so, try libX11-xcb.so.1
+INFO         | SharedLibrary::open for [libX11-xcb.so.1]
+INFO         | queryConfigs: Host EGL config 0x10 was not added
+INFO         | queryConfigs: Host EGL config 0x11 was not added
+INFO         | queryConfigs: Host EGL config 0x12 was not added
+INFO         | queryConfigs: Host EGL config 0x13 was not added
+INFO         | queryConfigs: Host EGL config 0x14 was not added
+INFO         | queryConfigs: Host EGL config 0x15 was not added
+INFO         | queryConfigs: Host EGL config 0x17 was not added
+INFO         | queryConfigs: Host EGL config 0x18 was not added
+INFO         | queryConfigs: Host EGL config 0x19 was not added
+INFO         | queryConfigs: Host EGL config 0x1a was not added
+INFO         | queryConfigs: Host EGL config 0x1b was not added
+INFO         | queryConfigs: Host EGL config 0x1c was not added
+INFO         | queryConfigs: Host EGL config 0x1d was not added
+INFO         | queryConfigs: Host EGL config 0x1e was not added
+INFO         | queryConfigs: Host EGL config 0x1f was not added
+INFO         | queryConfigs: Host EGL config 0x21 was not added
+INFO         | queryConfigs: Host EGL config 0x22 was not added
+INFO         | queryConfigs: Host EGL config 0x23 was not added
+INFO         | queryConfigs: Host EGL config 0x24 was not added
+INFO         | queryConfigs: Host EGL config 0x25 was not added
+INFO         | queryConfigs: Host EGL config 0x26 was not added
+INFO         | queryConfigs: Host EGL config 0x27 was not added
+INFO         | queryConfigs: Host EGL config 0x28 was not added
+INFO         | queryConfigs: Host EGL config 0x29 was not added
+INFO         | queryConfigs: Host EGL config 0x2a was not added
+INFO         | queryConfigs: Host EGL config 0x2b was not added
+INFO         | queryConfigs: Host EGL config 0x2c was not added
+INFO         | queryConfigs: Host EGL config 0x2d was not added
+INFO         | queryConfigs: Host EGL config 0x2e was not added
+INFO         | queryConfigs: Host EGL config 0x2f was not added
+INFO         | queryConfigs: Host EGL config 0x30 was not added
+INFO         | queryConfigs: Host EGL config 0x31 was not added
+INFO         | queryConfigs: Host EGL config 0x32 was not added
+INFO         | queryConfigs: Host EGL config 0x33 was not added
+INFO         | queryConfigs: Host EGL config 0x35 was not added
+INFO         | queryConfigs: Host EGL config 0x36 was not added
+INFO         | queryConfigs: Host EGL config 0x37 was not added
+INFO         | queryConfigs: Host EGL config 0x38 was not added
+INFO         | queryConfigs: Host EGL config 0x39 was not added
+INFO         | queryConfigs: Host EGL config 0x3a was not added
+INFO         | queryConfigs: Host EGL config 0x3b was not added
+INFO         | queryConfigs: Host EGL config 0x3c was not added
+INFO         | queryConfigs: Host EGL config 0x3d was not added
+INFO         | queryConfigs: Host EGL config 0x3f was not added
+INFO         | queryConfigs: Host EGL config 0x40 was not added
+INFO         | queryConfigs: Host EGL config 0x41 was not added
+INFO         | queryConfigs: Host EGL config 0x42 was not added
+INFO         | queryConfigs: Host EGL config 0x43 was not added
+INFO         | queryConfigs: Host EGL config 0x44 was not added
+INFO         | queryConfigs: Host EGL config 0x45 was not added
+INFO         | queryConfigs: Host EGL config 0x46 was not added
+INFO         | queryConfigs: Host EGL config 0x47 was not added
+INFO         | queryConfigs: Host EGL config 0x48 was not added
+INFO         | queryConfigs: Host EGL config 0x49 was not added
+INFO         | queryConfigs: Host EGL config 0x4a was not added
+INFO         | queryConfigs: Host EGL config 0x4b was not added
+INFO         | queryConfigs: Host EGL config 0x1 was not added
+INFO         | queryConfigs: Host EGL config 0x2 was not added
+INFO         | queryConfigs: Host EGL config 0x3 was not added
+INFO         | queryConfigs: Host EGL config 0x5 was not added
+INFO         | queryConfigs: Host EGL config 0x6 was not added
+INFO         | queryConfigs: Host EGL config 0x7 was not added
+INFO         | queryConfigs: Host EGL config 0x8 was not added
+INFO         | queryConfigs: Host EGL config 0xa was not added
+INFO         | queryConfigs: Host EGL config 0xb was not added
+INFO         | queryConfigs: Host EGL config 0xc was not added
+INFO         | queryConfigs: Host EGL config 0xd was not added
+INFO         | queryConfigs: Host EGL config 0xe was not added
+INFO         | queryConfigs: Host EGL config 0xf was not added
+INFO         | Initializing VkEmulation features:
+INFO         |     glInteropSupported: false
+INFO         |     useDeferredCommands: true
+INFO         |     createResourceWithRequirements: true
+INFO         |     useVulkanComposition: false
+INFO         |     useVulkanNativeSwapchain: false
+INFO         |     enable guestRenderDoc: false
+INFO         |     enable Ycbcr emulation: false
+INFO         |     guestVulkanOnly: false
+INFO         |     useDedicatedAllocations: false
+INFO         |     guestVulkanMaxApiVersion: 1.3.0
+INFO         |     enableProtectedMemoryEmulation: false
+INFO         |     VulkanDisableShaderFloatControls2: disabled ((vk_util::extensionSupported(mDeviceInfo.extensions, VK_KHR_SHADER_FLOAT_CONTROLS_2_EXTENSION_NAME) || mDeviceInfo.physdevProps.apiVersion >= VK_API_VERSION_1_4) && mDeviceInfo.physdevProps.vendorID == 0x1010)
+INFO         | Graphics Adapter Vendor Google (Google Inc.)
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (Google SwiftShader)
+INFO         | Graphics API Version OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 
+INFO         | Graphics Device Extensions N/A
+INFO         | Disabling sparse binding feature support
+INFO         | Sending adb public key [QAAAAOXqY6MTPVlb9o3OmpGLfZku+2j8ESxRMKyoMJEA5Oh2tllfpTe7A7n8/mHD2cRi9cr7WVG+GMUWVEiepG2ZQEWKuZ7mro2aoqzoZgVJkNeGSvUU1Xd8VJ3XFXg5f9d3tlc0evPYFxb/TIAn+LCCmcN+FHnmhFcdSdJpm4lzKm+vh3OXuVEyY9TFOpLC8D+52MRDhQJdXE2sEit7AtBzsuMuXaqpsO5VuT8QLRqU++lEvaTInLHV7czcPhA83n/Bcg5QUk3hCNleonpMYW/5TVEW3ZmI7UoUXZEPsK7kmbF7SGnvZDLLKS5Tk/woI0WkkH5XM4+v9TfCG+aInVdn7nKHJ4vYz3Xe1vatv51JUd1VBAknt0nbBpeV7c7uCLnxgUoO0hdvYJO9Eqo6aZHph36RAplKmhDf9T5s0DS2eD2k+OmBDdlduttiw+FIvpiHw+uJpFxaV3kr0drH0Ee0ZI8RqcT+M83a7gEwS/OH2mrhLUTF4Rn3pomOaaFFRzAWJojDMq3okMOrw2NOj/R3WjDypdOEbg4gLD44g1V2kO4qW1g9lipJHKC25TGNizuRGx61SGdsIHc+td+ODdujmNtZH+ywwI1lg7BxRT5U1cyVsTNFqzMcseda0uX4ePyXbFUjYJlii+mXMtxMPUYpSsljEsqQjUKhnARknGFGAe6hB6edcwEAAQA= runner@unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.debug.sf.nobootanimation=1
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.hardware.vulkan=ranchu
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196608
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAOXqY6MTPVlb9o3OmpGLfZku+2j8ESxRMKyoMJEA5Oh2tllfpTe7A7n8/mHD2cRi9cr7WVG+GMUWVEiepG2ZQEWKuZ7mro2aoqzoZgVJkNeGSvUU1Xd8VJ3XFXg5f9d3tlc0evPYFxb/TIAn+LCCmcN+FHnmhFcdSdJpm4lzKm+vh3OXuVEyY9TFOpLC8D+52MRDhQJdXE2sEit7AtBzsuMuXaqpsO5VuT8QLRqU++lEvaTInLHV7czcPhA83n/Bcg5QUk3hCNleonpMYW/5TVEW3ZmI7UoUXZEPsK7kmbF7SGnvZDLLKS5Tk/woI0WkkH5XM4+v9TfCG+aInVdn7nKHJ4vYz3Xe1vatv51JUd1VBAknt0nbBpeV7c7uCLnxgUoO0hdvYJO9Eqo6aZHph36RAplKmhDf9T5s0DS2eD2k+OmBDdlduttiw+FIvpiHw+uJpFxaV3kr0drH0Ee0ZI8RqcT+M83a7gEwS/OH2mrhLUTF4Rn3pomOaaFFRzAWJojDMq3okMOrw2NOj/R3WjDypdOEbg4gLD44g1V2kO4qW1g9lipJHKC25TGNizuRGx61SGdsIHc+td+ODdujmNtZH+ywwI1lg7BxRT5U1cyVsTNFqzMcseda0uX4ePyXbFUjYJlii+mXMtxMPUYpSsljEsqQjUKhnARknGFGAe6hB6edcwEAAQA= runner@unknown
+INFO         |   androidboot.qemu.avd_name=t
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.camera_protocol_ver=1
+INFO         |   androidboot.qemu.cpuvulkan.version=4206592
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=1080x2400
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR37X3X10X0
+INFO         |   androidboot.vbmeta.digest=451e57ed688ff746d2c636d52169ade253e2bc5bb30a5c3ff23679ca15d3bcd3
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6656
+INFO         |   androidboot.veritymode=enforcing
+qemu-system-x86_64-headless: warning: Number of SMP cpus requested (4) exceeds the recommended cpus supported by KVM (2)
+qemu-system-x86_64-headless: warning: Number of hotpluggable cpus requested (4) exceeds the recommended cpus supported by KVM (2)
+WARNING: cannnot unmap ptr 0x7fe94d401000 as it is in the protected range from 0x7fe84d400000 to 0x7fe94d600000
+pc_memory_init: above 4g size: 40000000
+INFO         | Monitoring duration of emulator setup.
+WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
+INFO         | Using security allow list from: /usr/local/lib/android/sdk/emulator/lib/emulator_access.json
+INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/2383/jwks/d085e186-22e2-4e33-8134-ac639e17c5cf/active.jwk
+INFO         | Scanning /run/user/1001/avd/running/2383/jwks/d085e186-22e2-4e33-8134-ac639e17c5cf for jwk keys.
+INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
+INFO         | Advertising in: /run/user/1001/avd/running/pid_2383.ini
+INFO         | Successfully initialized netsim WiFi
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+INFO         | setDisplayActiveConfig: id:0, 1080x2400
+INFO         | emulatorSetupEnvironment: Environment scene is not required
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+WARNING      | Failed to process .ini file /home/runner/.android/emu-update-last-check.ini for reading.
+WARNING      | Failed to process .ini file /home/runner/.android/emu-update-last-check.ini for reading.
++ pgrep -f qemu-system
+2383
++ timeout 240 adb wait-for-device
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
+++ seq 90
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ tr -d '\r'
+++ adb shell getprop sys.boot_completed
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ tr -d '\r'
+++ adb shell getprop sys.boot_completed
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ tr -d '\r'
+++ adb shell getprop sys.boot_completed
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ tr -d '\r'
+++ adb shell getprop sys.boot_completed
++ '[' '' = 1 ']'
++ sleep 2
++ for i in $(seq 90)
+++ adb shell getprop sys.boot_completed
+++ tr -d '\r'
++ '[' 1 = 1 ']'
++ break
++ adb shell getprop ro.product.cpu.abilist
+x86_64,arm64-v8a
++ adb shell wm size
+Physical size: 1080x2400
++ adb install -r -g universal.apk
+Performing Streamed Install
+Success
++ grep -E 'versionCode|versionName'
++ adb shell dumpsys package com.lockie.oyun
+    versionCode=1 minSdk=26 targetSdk=36
+    versionName=1.1.0
++ adb shell settings put secure immersive_mode_confirmations confirmed
++ adb shell settings put global hide_error_dialogs 1
++ sleep 40
++ adb logcat -c
++ adb logcat -G 8M
++ adb shell monkey -p com.lockie.oyun -c android.intent.category.LAUNCHER 1
+  bash arg: -p
+  bash arg: com.lockie.oyun
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.lockie.oyun, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.lockie.oyun"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.lockie.oyun"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=528ms (0ms mobile, 0ms wifi, 528ms not connected)
++ gec
+++ seq 25
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ tr '>' '\n'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
+cat: /sdcard/u.xml: No such file or directory
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ tr '>' '\n'
+++ tr -c '0-9\n' ' '
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ tr -c '0-9\n' ' '
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
++ b=' 737 1378  978 1520 '
++ '[' -n ' 737 1378  978 1520 ' ']'
++ set -- 737 1378 978 1520
++ adb shell input tap 857 1449
++ return
++ for t in 05 15 30 50 75 100
++ '[' 220 -lt 225 ']'
++ sleep 1
++ '[' 221 -lt 225 ']'
++ sleep 1
++ '[' 222 -lt 225 ']'
++ sleep 1
++ '[' 223 -lt 225 ']'
++ sleep 1
++ '[' 224 -lt 225 ']'
++ sleep 1
++ '[' 225 -lt 225 ']'
++ sh a05
++ adb exec-out screencap -p
++ for t in 05 15 30 50 75 100
++ '[' 226 -lt 235 ']'
++ sleep 1
++ '[' 227 -lt 235 ']'
++ sleep 1
++ '[' 228 -lt 235 ']'
++ sleep 1
++ '[' 229 -lt 235 ']'
++ sleep 1
++ '[' 230 -lt 235 ']'
++ sleep 1
++ '[' 231 -lt 235 ']'
++ sleep 1
++ '[' 232 -lt 235 ']'
++ sleep 1
++ '[' 233 -lt 235 ']'
++ sleep 1
++ '[' 234 -lt 235 ']'
++ sleep 1
++ '[' 235 -lt 235 ']'
++ sh a15
++ adb exec-out screencap -p
++ for t in 05 15 30 50 75 100
++ '[' 237 -lt 250 ']'
++ sleep 1
++ '[' 238 -lt 250 ']'
++ sleep 1
++ '[' 239 -lt 250 ']'
++ sleep 1
++ '[' 240 -lt 250 ']'
++ sleep 1
++ '[' 241 -lt 250 ']'
++ sleep 1
++ '[' 242 -lt 250 ']'
++ sleep 1
++ '[' 243 -lt 250 ']'
++ sleep 1
++ '[' 244 -lt 250 ']'
++ sleep 1
++ '[' 245 -lt 250 ']'
++ sleep 1
++ '[' 246 -lt 250 ']'
++ sleep 1
++ '[' 247 -lt 250 ']'
++ sleep 1
++ '[' 248 -lt 250 ']'
++ sleep 1
++ '[' 249 -lt 250 ']'
++ sleep 1
++ '[' 250 -lt 250 ']'
++ sh a30
++ adb exec-out screencap -p
++ for t in 05 15 30 50 75 100
++ '[' 252 -lt 270 ']'
++ sleep 1
++ '[' 253 -lt 270 ']'
++ sleep 1
++ '[' 254 -lt 270 ']'
++ sleep 1
++ '[' 255 -lt 270 ']'
++ sleep 1
++ '[' 256 -lt 270 ']'
++ sleep 1
++ '[' 257 -lt 270 ']'
++ sleep 1
++ '[' 258 -lt 270 ']'
++ sleep 1
++ '[' 259 -lt 270 ']'
++ sleep 1
++ '[' 260 -lt 270 ']'
++ sleep 1
++ '[' 261 -lt 270 ']'
++ sleep 1
++ '[' 262 -lt 270 ']'
++ sleep 1
++ '[' 263 -lt 270 ']'
++ sleep 1
++ '[' 264 -lt 270 ']'
++ sleep 1
++ '[' 265 -lt 270 ']'
++ sleep 1
++ '[' 266 -lt 270 ']'
++ sleep 1
++ '[' 267 -lt 270 ']'
++ sleep 1
++ '[' 268 -lt 270 ']'
++ sleep 1
++ '[' 269 -lt 270 ']'
++ sleep 1
++ '[' 270 -lt 270 ']'
++ sh a50
++ adb exec-out screencap -p
++ for t in 05 15 30 50 75 100
++ '[' 271 -lt 295 ']'
++ sleep 1
++ '[' 272 -lt 295 ']'
++ sleep 1
++ '[' 273 -lt 295 ']'
++ sleep 1
++ '[' 274 -lt 295 ']'
++ sleep 1
++ '[' 275 -lt 295 ']'
++ sleep 1
++ '[' 276 -lt 295 ']'
++ sleep 1
++ '[' 277 -lt 295 ']'
++ sleep 1
++ '[' 278 -lt 295 ']'
++ sleep 1
++ '[' 279 -lt 295 ']'
++ sleep 1
++ '[' 280 -lt 295 ']'
++ sleep 1
++ '[' 281 -lt 295 ']'
++ sleep 1
++ '[' 282 -lt 295 ']'
++ sleep 1
++ '[' 283 -lt 295 ']'
++ sleep 1
++ '[' 284 -lt 295 ']'
++ sleep 1
++ '[' 285 -lt 295 ']'
++ sleep 1
++ '[' 286 -lt 295 ']'
++ sleep 1
++ '[' 287 -lt 295 ']'
++ sleep 1
++ '[' 288 -lt 295 ']'
++ sleep 1
++ '[' 289 -lt 295 ']'
++ sleep 1
++ '[' 290 -lt 295 ']'
++ sleep 1
++ '[' 291 -lt 295 ']'
++ sleep 1
++ '[' 292 -lt 295 ']'
++ sleep 1
++ '[' 293 -lt 295 ']'
++ sleep 1
++ '[' 294 -lt 295 ']'
++ sleep 1
++ '[' 295 -lt 295 ']'
++ sh a75
++ adb exec-out screencap -p
++ for t in 05 15 30 50 75 100
++ '[' 296 -lt 320 ']'
++ sleep 1
++ '[' 297 -lt 320 ']'
++ sleep 1
++ '[' 298 -lt 320 ']'
++ sleep 1
++ '[' 299 -lt 320 ']'
++ sleep 1
++ '[' 300 -lt 320 ']'
++ sleep 1
++ '[' 301 -lt 320 ']'
++ sleep 1
++ '[' 302 -lt 320 ']'
++ sleep 1
++ '[' 303 -lt 320 ']'
++ sleep 1
++ '[' 304 -lt 320 ']'
++ sleep 1
++ '[' 305 -lt 320 ']'
++ sleep 1
++ '[' 306 -lt 320 ']'
++ sleep 1
++ '[' 307 -lt 320 ']'
++ sleep 1
++ '[' 308 -lt 320 ']'
++ sleep 1
++ '[' 309 -lt 320 ']'
++ sleep 1
++ '[' 310 -lt 320 ']'
++ sleep 1
++ '[' 311 -lt 320 ']'
++ sleep 1
++ '[' 312 -lt 320 ']'
++ sleep 1
++ '[' 313 -lt 320 ']'
++ sleep 1
++ '[' 314 -lt 320 ']'
++ sleep 1
++ '[' 315 -lt 320 ']'
++ sleep 1
++ '[' 316 -lt 320 ']'
++ sleep 1
++ '[' 317 -lt 320 ']'
++ sleep 1
++ '[' 318 -lt 320 ']'
++ sleep 1
++ '[' 319 -lt 320 ']'
++ sleep 1
++ '[' 320 -lt 320 ']'
++ sh a100
++ adb exec-out screencap -p
++ adb shell pidof com.lockie.oyun
+5006
++ adb shell am force-stop com.lockie.oyun
++ sleep 2
++ adb shell monkey -p com.lockie.oyun -c android.intent.category.LAUNCHER 1
+  bash arg: -p
+  bash arg: com.lockie.oyun
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.lockie.oyun, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.lockie.oyun"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.lockie.oyun"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=266ms (0ms mobile, 0ms wifi, 266ms not connected)
++ gec
+++ seq 25
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ adb shell cat /sdcard/u.xml
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr '>' '\n'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ tr -c '0-9\n' ' '
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ tr -c '0-9\n' ' '
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ grep -i 'text="continue"'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ tr -c '0-9\n' ' '
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ grep -i 'text="continue"'
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ tr '>' '\n'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ tr '>' '\n'
+++ adb shell cat /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr '>' '\n'
+++ tr -c '0-9\n' ' '
+++ grep -i 'text="continue"'
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ adb shell cat /sdcard/u.xml
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ tr '>' '\n'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ tr -c '0-9\n' ' '
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ tr '>' '\n'
+++ adb shell cat /sdcard/u.xml
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ for i in $(seq 25)
++ adb shell uiautomator dump /sdcard/u.xml
+++ adb shell cat /sdcard/u.xml
+++ tr '>' '\n'
+++ grep -i 'text="continue"'
+++ grep -oE '\[[0-9]+,[0-9]+\]\[[0-9]+,[0-9]+\]'
+++ tr -c '0-9\n' ' '
++ b=
++ '[' -n '' ']'
++ sleep 2
++ adb shell input tap 852 1448
++ sleep 50
++ sh ikinci
++ adb exec-out screencap -p
++ adb shell pidof com.lockie.oyun
++ adb logcat -d
++ grep -E 'Unity|AndroidRuntime|DEBUG|lockie|zorbiq' tam.txt
++ head -c 900000
++ tail -c 200000 tam.txt
++ tail -20 emu.txt
+WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
+INFO         | Using security allow list from: /usr/local/lib/android/sdk/emulator/lib/emulator_access.json
+INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/2383/jwks/d085e186-22e2-4e33-8134-ac639e17c5cf/active.jwk
+INFO         | Scanning /run/user/1001/avd/running/2383/jwks/d085e186-22e2-4e33-8134-ac639e17c5cf for jwk keys.
+INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
+INFO         | Advertising in: /run/user/1001/avd/running/pid_2383.ini
+INFO         | Successfully initialized netsim WiFi
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+INFO         | setDisplayActiveConfig: id:0, 1080x2400
+INFO         | emulatorSetupEnvironment: Environment scene is not required
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+WARNING      | Failed to process .ini file /home/runner/.android/emu-update-last-check.ini for reading.
+WARNING      | Failed to process .ini file /home/runner/.android/emu-update-last-check.ini for reading.
+INFO         | Boot completed in 71912 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+INFO         | Created VkInstance:0x55a25f746000 for application:'Lockie' engine:'Unity'.
+INFO         | Destroyed VkInstance:0x55a25f746000 for application:'Lockie' engine:'Unity'.
+INFO         | Created VkInstance:0x55a248c58000 for application:'Lockie' engine:'Unity'.
+INFO         | Destroyed VkInstance:0x55a248c58000 for application:'Lockie' engine:'Unity'.
