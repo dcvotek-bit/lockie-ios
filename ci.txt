@@ -1,0 +1,27 @@
++ S=/usr/local/lib/android/sdk
+++ tail -1
+++ ls -d /usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ export PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/lib/android/sdk/emulator:/usr/local/lib/android/sdk/platform-tools:/usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ PATH=/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/lib/android/sdk/emulator:/usr/local/lib/android/sdk/platform-tools:/usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ sudo chmod 666 /dev/kvm
++ ls -l /dev/kvm
+crw-rw-rw- 1 root kvm 10, 232 Dec 24 05:06 /dev/kvm
++ curl -sLo bt.jar https://github.com/google/bundletool/releases/download/1.17.2/bundletool-all-1.17.2.jar
++ yes
++ sdkmanager emulator platform-tools 'system-images;android-34;google_apis;x86_64'
+yes: standard output: Broken pipe
++ echo no
++ avdmanager create avd -n t -k 'system-images;android-34;google_apis;x86_64' -d pixel_6 --force
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
++ wait %1
++ keytool -genkeypair -keystore d.jks -alias d -storepass android -keypass android -keyalg RSA -dname CN=d -validity 100
++ java -jar bt.jar build-apks --bundle=a.aab --output=a.apks --mode=universal --ks=d.jks --ks-key-alias=d --ks-pass=pass:android --key-pass=pass:android
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::arrayBaseOffset has been called by com.google.protobuf.UnsafeUtil$MemoryAccessor (file:/home/runner/work/lockie-ios/lockie-ios/bt.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.protobuf.UnsafeUtil$MemoryAccessor
+WARNING: sun.misc.Unsafe::arrayBaseOffset will be removed in a future release
++ unzip -oq a.apks universal.apk
++ adb wait-for-device
++ emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -memory 4096 -cores 4
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
