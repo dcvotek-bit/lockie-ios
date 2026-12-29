@@ -1,0 +1,32 @@
+== Lockie
+ derleme durumu: VALID
+ derleme 113 2026-12-28T20:42:24-08:00 şifreleme beyanı: False
+    en-US [('APP_IPHONE_61', ['1.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png', '9.png', '10.png'])]
+    tr [('APP_IPHONE_61', ['1.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png', '9.png', '10.png'])]
+ İNCELEMEYE GÖNDERİLDİ: 1.1.1 WAITING_FOR_REVIEW WAITING_FOR_REVIEW
+== Stellaris
+ derleme durumu: VALID
+ derleme 132 2026-12-28T15:09:41-08:00 şifreleme beyanı: False
+    en-GB []
+    en-US [('APP_IPHONE_61', ['1_hub.jpg', '2_battle.jpg', '3_market.jpg', '4_champions.jpg', '5_armor.jpg', '6_event.jpg'])]
+    tr [('APP_IPHONE_61', ['store_1_hub.jpg', 'store_2_savas.jpg', 'store_3_vs.jpg', 'store_4_sampiyon.jpg', 'store_5_karakter.jpg', 'store_6_sezon.jpg'])]
+ İNCELEMEYE GÖNDERİLDİ: 1.4.1 WAITING_FOR_REVIEW WAITING_FOR_REVIEW
+== Zen Bahçe
+ derleme durumu: VALID
+ derleme 112 2026-12-28T15:51:38-08:00 şifreleme beyanı: False
+    tr [('APP_IPHONE_61', ['1.png', '2.png', '3.png', '4.png', '5.png', '6.png'])]
+    en-US [('APP_IPHONE_61', ['1.png', '2.png', '3.png', '4.png', '5.png', '6.png'])]
+    en-GB []
+ İNCELEMEYE GÖNDERİLDİ: 1.2.1 WAITING_FOR_REVIEW WAITING_FOR_REVIEW
+== EquaScale
+ derleme durumu: VALID
+ derleme 111 2026-12-28T14:40:38-08:00 şifreleme beyanı: False
+    en-GB [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+    es-ES [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+    fr-FR [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+    it [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+    en-US [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+    de-DE [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+    tr [('APP_IPHONE_61', ['1_1206x2622.png', '2.png', '3.png', '4.png', '5.png', '6.png', '7.png', '8.png'])]
+ İNCELEMEYE GÖNDERİLDİ: 1.2.1 WAITING_FOR_REVIEW WAITING_FOR_REVIEW
+BITTI, hata: []
