@@ -1,0 +1,87 @@
+[
+ {
+  "name": "Lockie",
+  "app": "6848527222",
+  "version": {
+   "version": "1.1.1",
+   "text": {
+    "tr": {
+     "whatsNew": "• Arkadaşının telefon saati yanlış olsa bile ortak dostunuzun bakımı artık kilitlenmiyor\n• Başka bir ülkeye gidince günlük görevler ve haftanın dileği karışmıyor\n• Ortak dostla ilgili hatalar giderildi\n• Küçük düzeltmeler ve iyileştirmeler"
+    },
+    "en-US": {
+     "whatsNew": "• Caring for a shared pet no longer gets stuck when a friend's phone clock is wrong\n• Daily quests and the wish of the week stay in order when you travel to another time zone\n• Fixed issues with shared pets\n• Small fixes and improvements"
+    }
+   },
+   "build": 113
+  }
+ },
+ {
+  "name": "Stellaris",
+  "app": "6838049198",
+  "version": {
+   "version": "1.4.1",
+   "text": {
+    "tr": {
+     "whatsNew": "• Turnuvada elensen bile günlük ödül, görev, sezon ve patron altınların artık sende kalıyor\n• Zaten senin olan zırh ve kask için ikinci kez altın gitmiyor\n• Kaydının artık bir yedeği var\n• Küçük düzeltmeler ve iyileştirmeler"
+    },
+    "en-US": {
+     "whatsNew": "• Knocked out of a tournament? The gold from your daily, quest, season and boss rewards now stays with you\n• Armor and helmets you already own can't be charged twice\n• Your save now has a backup\n• Small fixes and improvements"
+    },
+    "en-GB": {
+     "whatsNew": "• Knocked out of a tournament? The gold from your daily, quest, season and boss rewards now stays with you\n• Armour and helmets you already own can't be charged twice\n• Your save now has a backup\n• Small fixes and improvements"
+    }
+   },
+   "build": 132
+  }
+ },
+ {
+  "name": "Zen Bahçe",
+  "app": "6844203654",
+  "version": {
+   "version": "1.2.1",
+   "text": {
+    "tr": {
+     "whatsNew": "• Gece yarısını geçen günlük bulmaca artık serini bozmuyor\n• Bitirdiğin bir seviyeyi atlamak ücretsiz\n• Yarıda kalan satın almalar daha güvenli tamamlanıyor\n• İlerlemen bozuk kayıtlara karşı daha iyi korunuyor\n• Küçük düzeltmeler ve iyileştirmeler"
+    },
+    "en-US": {
+     "whatsNew": "• A daily puzzle that runs past midnight no longer breaks your streak\n• Skipping a level you already finished is free\n• Interrupted purchases are completed more reliably\n• Your progress is better protected against damaged saves\n• Small fixes and improvements"
+    },
+    "en-GB": {
+     "whatsNew": "• A daily puzzle that runs past midnight no longer breaks your streak\n• Skipping a level you already finished is free\n• Interrupted purchases are completed more reliably\n• Your progress is better protected against damaged saves\n• Small fixes and improvements"
+    }
+   },
+   "build": 112
+  }
+ },
+ {
+  "name": "EquaScale",
+  "app": "6845256981",
+  "version": {
+   "version": "1.2.1",
+   "text": {
+    "tr": {
+     "whatsNew": "• Gece yarısını geçen günlük bulmaca artık serini bozmuyor\n• İpucu düğmesine iki kez dokununca yalnız bir ipucu gidiyor\n• İlerlemenin artık bir yedeği var\n• Küçük düzeltmeler ve iyileştirmeler"
+    },
+    "en-US": {
+     "whatsNew": "• A daily puzzle that runs past midnight no longer breaks your streak\n• Double-tapping the hint button uses only one hint\n• Your progress now has a backup\n• Small fixes and improvements"
+    },
+    "en-GB": {
+     "whatsNew": "• A daily puzzle that runs past midnight no longer breaks your streak\n• Double-tapping the hint button uses only one hint\n• Your progress now has a backup\n• Small fixes and improvements"
+    },
+    "de-DE": {
+     "whatsNew": "• Ein Tagesrätsel, das über Mitternacht hinausgeht, unterbricht deine Serie nicht mehr\n• Doppeltes Tippen auf den Tipp-Knopf verbraucht nur noch einen Tipp\n• Dein Fortschritt hat jetzt eine Sicherungskopie\n• Kleine Fehlerbehebungen und Verbesserungen"
+    },
+    "fr-FR": {
+     "whatsNew": "• Un défi du jour terminé après minuit n'interrompt plus ta série\n• Toucher deux fois le bouton d'indice n'utilise plus qu'un seul indice\n• Ta progression a maintenant une copie de secours\n• Petites corrections et améliorations"
+    },
+    "es-ES": {
+     "whatsNew": "• Un reto diario que termina después de medianoche ya no rompe tu racha\n• Tocar dos veces el botón de pista gasta solo una pista\n• Tu progreso ahora tiene una copia de seguridad\n• Pequeñas correcciones y mejoras"
+    },
+    "it": {
+     "whatsNew": "• Una sfida del giorno che supera la mezzanotte non interrompe più la tua serie\n• Toccare due volte il pulsante dell'indizio ne consuma uno solo\n• I tuoi progressi ora hanno una copia di riserva\n• Piccole correzioni e miglioramenti"
+    }
+   },
+   "build": 111
+  }
+ }
+]

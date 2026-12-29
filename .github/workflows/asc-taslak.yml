@@ -1,0 +1,30 @@
+# Mağaza metinleri ve ekran görüntüleri: App Store Connect API ile (tarayıcı girişi gerekmez).
+# Tetikleme: Tools/asc-taslak.sh, "asc-taslak" dalına iter. Hiçbir şeyi incelemeye göndermez.
+# Gizliler (değerleri asla dosyaya yazılmaz): ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8. Yalnız "hazırlanıyor" sürümüne yazar, incelemeye göndermez.
+name: App Store taslakları
+on:
+  push:
+    branches: [asc-taslak]
+permissions:
+  contents: write
+concurrency: asc-taslak
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yükle
+        env:
+          KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          pip install --quiet pyjwt cryptography requests
+          mkdir -p "$HOME/k" && printf '%s\n' "$KEY_P8" > "$HOME/k/key.p8"
+          set -o pipefail; kod=0
+          KEY_PATH="$HOME/k/key.p8" YENILE=$(cat yenile.txt) GONDER="$(cat gonder.txt)" python asc_taslak.py 2>&1 | tee sonuc.txt || kod=$?
+          rm -f "$HOME/k/key.p8"
+          git config user.name ci; git config user.email ci@users.noreply.github.com
+          git checkout -q --orphan asc-sonuc; git rm -rqf --cached .; git add sonuc.txt; git commit -qm sonuc; git push -qf origin asc-sonuc
+          exit $kod
