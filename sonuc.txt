@@ -1,0 +1,35 @@
+sonuç: success  derleme: 117  kaynak: 8794699e1e7189fe4dc7f4f68c153371991d1bf9
+== pod
+Analyzing dependencies
+Adding spec repo `trunk` with CDN `https://cdn.cocoapods.org/`
+Downloading dependencies
+Generating Pods project
+Integrating client project
+
+[!] Please close any current Xcode sessions and use `Unity-iPhone.xcworkspace` for this project from now on.
+Pod installation complete! There are 4 dependencies from the Podfile and 17 total pods installed.
+
+[!] FirebaseCore has been deprecated in favor of the Firebase Apple SDK via Swift Package Manager. Existing CocoaPods versions will remain available and installations will remain functional, but new versions will no longer be published to CocoaPods after October 2026. See: https://firebase.google.com/docs/ios/cocoapods-deprecation
+== arşiv
+    export JAVA_ARCHIVE_CLASSES\=YES
+    export JAVA_ARCHIVE_TYPE\=JAR
+** ARCHIVE SUCCEEDED **
+/Users/runner/work/lockie-ios/lockie-ios/ios/Unity-iPhone.xcodeproj: UnityFramework: ld: warning: ignoring duplicate libraries: '-lc++'
+/Users/runner/work/lockie-ios/lockie-ios/ios/Unity-iPhone.xcodeproj: UnityFramework: ld: warning: search path '/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.A7SOaa/Metal.xctoolchain/usr/lib/swift/iphoneos' not found
+== gönderim
+2027-01-01 21:58:34.630 xcodebuild[13544:39878] Starting upload
+2027-01-01 21:58:35.450 xcodebuild[13544:40249] Progress 0%: Preparing to upload ‘Lockie.ipa’…
+2027-01-01 22:00:00.221 xcodebuild[13544:40264] Progress 0%: Requesting upload instructions from App Store Connect…
+2027-01-01 22:00:02.631 xcodebuild[13544:40264] Progress 0%: Preparing file for upload to App Store Connect…
+2027-01-01 22:00:02.667 xcodebuild[13544:40264] Progress 0%: Preparing file for upload to App Store Connect…
+2027-01-01 22:00:02.667 xcodebuild[13544:40264] Progress 0%: Uploading to App Store Connect…
+2027-01-01 22:00:02.820 xcodebuild[13544:40264] Progress 5%: Uploading to App Store Connect…
+2027-01-01 22:00:02.828 xcodebuild[13544:40264] Progress 5%: Uploading to App Store Connect…
+2027-01-01 22:00:03.465 xcodebuild[13544:40264] Progress 62%: Uploading to App Store Connect…
+2027-01-01 22:00:03.466 xcodebuild[13544:40264] Progress 62%: Uploading to App Store Connect…
+2027-01-01 22:00:04.078 xcodebuild[13544:40264] Progress 62%: Completing upload…
+2027-01-01 22:00:07.222 xcodebuild[13544:40266] Progress 62%: Uploaded package is processing.
+2027-01-01 22:00:07.232 xcodebuild[13544:40266] Progress 62%: Upload succeeded.
+warning: exportArchive App Store Connect Warning. SDK version issue. This app was built with the iOS 26.5 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.
+Uploaded Unity-iPhone
+** EXPORT SUCCEEDED **
