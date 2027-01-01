@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Lockie";
+"NSMotionUsageDescription" = "Lockie reads today's step count so your pet gets energy when you walk. It never leaves your phone.";
+"NSUserTrackingUsageDescription" = "This lets us show you more relevant ads, which keeps Lockie free to play.";
+"NSPhotoLibraryAddUsageDescription" = "Lockie saves the photo card of your pet to your library when you choose Save Image.";

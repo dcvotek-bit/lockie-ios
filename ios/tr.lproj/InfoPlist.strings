@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Lockie";
+"NSMotionUsageDescription" = "Lockie, yürüdükçe hayvanının enerjisi artsın diye bugünkü adım sayını okur. Bu bilgi telefonundan çıkmaz.";
+"NSUserTrackingUsageDescription" = "Bu izin sana daha ilgili reklamlar göstermemizi sağlar; böylece Lockie ücretsiz kalır.";
+"NSPhotoLibraryAddUsageDescription" = "\"Görüntüyü Kaydet\" dediğinde hayvanının fotoğraf kartı arşivine eklenir.";

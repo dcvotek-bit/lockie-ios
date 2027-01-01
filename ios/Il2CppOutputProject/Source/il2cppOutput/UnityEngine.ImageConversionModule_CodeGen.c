@@ -1,0 +1,47 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void EmbeddedAttribute__ctor_m65390AB9D1D035334DA196EF70810168F1A492C7 (void);
+extern void RefSafetyRulesAttribute__ctor_mE61C0B3A912DC2E376DC6CFDB085C93AC74B04BE (void);
+extern void ImageConversion_EncodeToPNG_m0804AD31B83C653AEBB234F6CC31A02D4FA7C945 (void);
+extern void ImageConversion_LoadImage_m3626874693C36249953A6A347C736E24ADD687F2 (void);
+extern void ImageConversion_LoadImage_m1797365F78319B68638DE8BB02836F8D60760041 (void);
+extern void ImageConversion_EncodeArrayToPNG_Internal_m52FA8B58D7CDBD5285CEA129B4C7FBA16CDD2B1F (void);
+extern void ImageConversion_EncodeArrayToPNG_mC4006BCEED5DAC8D1752B11564878E275F1D442F (void);
+extern void ImageConversion_EncodeToPNG_Injected_m27F09F7CD5DF100E0570C37F8D8693B0611AE2A7 (void);
+extern void ImageConversion_LoadImage_Injected_m9252BDADAF202994C62FE110A05480D59BB6CDCE (void);
+extern void ImageConversion_EncodeArrayToPNG_Internal_Injected_mF4DE1A86C6F04C5A6A6D01D5367DD9E5C73489CA (void);
+static Il2CppMethodPointer s_methodPointers[10] = 
+{
+	EmbeddedAttribute__ctor_m65390AB9D1D035334DA196EF70810168F1A492C7,
+	RefSafetyRulesAttribute__ctor_mE61C0B3A912DC2E376DC6CFDB085C93AC74B04BE,
+	ImageConversion_EncodeToPNG_m0804AD31B83C653AEBB234F6CC31A02D4FA7C945,
+	ImageConversion_LoadImage_m3626874693C36249953A6A347C736E24ADD687F2,
+	ImageConversion_LoadImage_m1797365F78319B68638DE8BB02836F8D60760041,
+	ImageConversion_EncodeArrayToPNG_Internal_m52FA8B58D7CDBD5285CEA129B4C7FBA16CDD2B1F,
+	ImageConversion_EncodeArrayToPNG_mC4006BCEED5DAC8D1752B11564878E275F1D442F,
+	ImageConversion_EncodeToPNG_Injected_m27F09F7CD5DF100E0570C37F8D8693B0611AE2A7,
+	ImageConversion_LoadImage_Injected_m9252BDADAF202994C62FE110A05480D59BB6CDCE,
+	ImageConversion_EncodeArrayToPNG_Internal_Injected_mF4DE1A86C6F04C5A6A6D01D5367DD9E5C73489CA,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_ImageConversionModule_CodeGenModule;
+const Il2CppCodeGenModule g_UnityEngine_ImageConversionModule_CodeGenModule = 
+{
+	"UnityEngine.ImageConversionModule.dll",
+	10,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
